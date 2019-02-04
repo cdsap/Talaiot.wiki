@@ -129,7 +129,7 @@ class JsonPublisher implements Publisher {
 
 Finally we need to register the Custom Publisher in the `talaiot` configuration:
 
-KTS
+###### KTS
 ````
 talaiot {
     publishers {
@@ -138,7 +138,7 @@ talaiot {
 }
 ````
 
-Groovy
+###### Groovy
 ```
 talaiot {
     publishers {
