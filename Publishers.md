@@ -3,10 +3,12 @@ In terms of publishing Talaiot include some default Publishers, but at the same 
 you can extend it and create your own publisher for your requirements
 
 ### Predefined Publishers
-| Property  |      Description                      |
-|---------- |---------------------------------------|
-| outputPublisher  |  Disable the output of the execution  |
-| influxDbPublisher  |  Disable the output of the execution  |
+
+
+| Property           |      Description                                                                                       |
+|------------------- |--------------------------------------------------------------------------------------------------------|
+| OutputPublisher    | Publish the results of the build on the console, this Publisher will only print the task name and duration |
+| InfluxDbPublisher  | Publish the results of the build to the InfluxDb database defined in the configuration                |
 
 
 #### OutputPublisher
